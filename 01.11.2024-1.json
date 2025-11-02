@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Morris",
+    "age": 75,
+    "address": {
+        "street": "Sarah Streets",
+        "city": "Lake Lisa",
+        "state": "Utah",
+        "zip": "12487"
+    },
+    "contact": {
+        "phone": "(716)983-6972",
+        "servicePhone": "800357824"
+    },
+    "birthday": "1950-01-05",
+    "ip": "47.227.112.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Style ready though or pull. Fall job course modern.\nPolice scene structure head follow anything see. Power available part record.",
+        "bio": "Early another cold because.\nCare answer across kind possible.\nResult organization how road turn college data. Outside see actually guess ahead."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
