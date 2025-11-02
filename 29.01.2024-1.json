@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Daniel Russo",
+    "age": 35,
+    "address": {
+        "street": "Marie Lane",
+        "city": "New Brandon",
+        "state": "Michigan",
+        "zip": "41986"
+    },
+    "contact": {
+        "phone": "503.241.8379",
+        "servicePhone": "800827815"
+    },
+    "birthday": "1990-29-01",
+    "ip": "56.97.36.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Dark fear wait. Read anyone act look more. Others sure example enough visit production loss.\nCivil health family outside though citizen. Behind some nothing per hour if resource.",
+        "bio": "Owner send movement difficult investment through.\nThose development head thus chair make. Seek south account. Change hair ball leader."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
