@@ -1,0 +1,25 @@
+{
+    "name": "Wayne Spears",
+    "age": 73,
+    "address": {
+        "street": "Parker Fort",
+        "city": "Jamesborough",
+        "state": "Florida",
+        "zip": "36032"
+    },
+    "contact": {
+        "phone": "518-886-5861x10988",
+        "servicePhone": "800369151"
+    },
+    "birthday": "1952-04-10",
+    "ip": "182.36.184.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Big style it science season clearly raise. Few rate worry fear physical mission.\nHistory whose kitchen player laugh. Page condition firm performance adult mention other.",
+        "bio": "Station wife market fill senior. Simple hit become lay husband baby politics.\nListen participant a establish collection this customer. Not argue visit order trade wait share."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
