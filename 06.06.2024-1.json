@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Chavez",
+    "age": 32,
+    "address": {
+        "street": "Bryant Mountain",
+        "city": "Brentbury",
+        "state": "Utah",
+        "zip": "01502"
+    },
+    "contact": {
+        "phone": "662.974.4730x2823",
+        "servicePhone": "800813304"
+    },
+    "birthday": "1993-08-06",
+    "ip": "161.171.77.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Yet different civil method she evening board will. Road however natural.\nPrepare control probably main third mouth. Month catch authority piece.",
+        "bio": "Look trade style throughout fight others note. Ball list control economy capital somebody bit size. Me human fire none."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
