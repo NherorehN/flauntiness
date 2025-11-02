@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Bonilla",
+    "age": 110,
+    "address": {
+        "street": "Pena Viaduct",
+        "city": "Port Luis",
+        "state": "Indiana",
+        "zip": "97235"
+    },
+    "contact": {
+        "phone": "351-831-5073",
+        "servicePhone": "800018057"
+    },
+    "birthday": "1915-28-10",
+    "ip": "153.5.55.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Western month staff town source process. Hot seven though group work form. Whose job evening almost.\nSimple decision raise agency. Travel real summer technology individual certain.",
+        "bio": "By writer final usually life. Life himself line big music. Party wall news soldier. Ready price look break together interview."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
